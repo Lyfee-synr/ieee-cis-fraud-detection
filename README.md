@@ -26,7 +26,7 @@ The last two rows matter. The hold-out sets cover the same period as the trainin
 |---|---|
 | `notebook/CMP6202_IEEE_Fraud.ipynb` | full notebook with outputs |
 | `notebook/CMP6202_IEEE_Fraud.py` | the same code as a script, for reading (it needs Colab and Google Drive to run) |
-| `notebook/IEEE_Fraud_Kaggle_short.ipynb` | short version for Kaggle: retrains the first version on 100,000 rows with 5-fold cross-validation, without an API key and without scoring a hold-out set |
+| `notebook/IEEE_Fraud_Kaggle_short.ipynb` | short version, also [on Kaggle with its outputs](https://www.kaggle.com/code/kimyeontanv/ieee-cis-fraud-detection-short-lightgbm-version): retrains the first version on 100,000 rows with 5-fold cross-validation, without an API key and without scoring a hold-out set |
 | `results/` | tables and settings saved by Appendices D and E |
 | `figures/` | charts from Appendices D and E |
 | `scripts/make_figures.py` | redraws the chart that compares the ten algorithms |
@@ -48,7 +48,9 @@ The notebook downloads the files and draws the same samples again with a fixed s
 
 **To read the results only,** open the [notebook in Colab](https://colab.research.google.com/github/Lyfee-synr/ieee-cis-fraud-detection/blob/main/notebook/CMP6202_IEEE_Fraud.ipynb) or on GitHub. The outputs are saved in it, so nothing has to be run and no Kaggle account is needed.
 
-**To run it again,** you need your own free Kaggle account. Colab Secrets belong to each user, so the notebook cannot use the author's token, and no token is stored here.
+**To rerun a short version without an API key,** open the [Kaggle notebook](https://www.kaggle.com/code/kimyeontanv/ieee-cis-fraud-detection-short-lightgbm-version). Sign in, accept the competition rules, click **Copy & Edit** and then **Run All**. It retrains the first version on the same 100,000 transactions in about 13 minutes on a CPU and gives the same cross-validation PR-AUC (0.737). It does not score a hold-out set.
+
+**To run the full notebook again,** you need your own free Kaggle account. Colab Secrets belong to each user, so the notebook cannot use the author's token, and no token is stored here.
 
 The notebook was written for Google Colab with Google Drive. The project used Colab Pro with the high-memory runtime.
 
