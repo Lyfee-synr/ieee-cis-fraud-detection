@@ -1,0 +1,3 @@
+Set,Rows,Fraud cases,Fraud %,First day,Last day
+"Development (100,000-row sample)",100000,3499,3.499,1,182
+"New hold-out (unseen rows, stratified)",50000,1750,3.5000000000000004,1,182

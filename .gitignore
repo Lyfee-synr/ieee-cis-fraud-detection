@@ -1,0 +1,16 @@
+# competition data must not be shared (competition rule 7B)
+data/
+*transaction.csv
+*identity.csv
+train.csv
+test.csv
+holdout_ids.csv
+holdout2_ids.csv
+*predictions.csv
+*.npy
+# credentials
+kaggle.json
+.env
+# Python and Jupyter
+__pycache__/
+.ipynb_checkpoints/

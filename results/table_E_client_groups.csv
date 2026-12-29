@@ -1,0 +1,4 @@
+Group,Rows,Fraud,Fraud %,PR-AUC,Recall,Precision
+Client with a known fraud,3286,1345,40.931223,0.9934,0.980669,0.914702
+"Known client, no known fraud",35560,120,0.337458,0.625591,0.658333,0.467456
+New client,11154,284,2.546172,0.768249,0.700704,0.783465

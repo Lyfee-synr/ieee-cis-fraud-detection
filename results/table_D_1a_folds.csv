@@ -1,0 +1,11 @@
+CV,Fold,Train rows,Train fraud,Validation rows,Validation fraud,Validation days
+Stratified (main),1,80000,2800,20000,699,1-182
+Stratified (main),2,80000,2799,20000,700,1-182
+Stratified (main),3,80000,2799,20000,700,1-182
+Stratified (main),4,80000,2799,20000,700,1-182
+Stratified (main),5,80000,2799,20000,700,1-182
+TimeSeriesSplit (check),1,16670,446,16666,555,22-51
+TimeSeriesSplit (check),2,33336,1001,16666,669,51-84
+TimeSeriesSplit (check),3,50002,1670,16666,607,84-114
+TimeSeriesSplit (check),4,66668,2277,16666,670,114-148
+TimeSeriesSplit (check),5,83334,2947,16666,552,148-182

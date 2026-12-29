@@ -1,0 +1,15 @@
+{
+  "best_params_": {
+    "model__colsample_bytree": 0.599553413970498,
+    "model__learning_rate": 0.054629323613976044,
+    "model__min_child_samples": 223,
+    "model__n_estimators": 1160,
+    "model__num_leaves": 168,
+    "model__reg_lambda": 0.0034311360623895345,
+    "model__scale_pos_weight": 3,
+    "model__subsample": 0.9244569121330419,
+    "model__subsample_freq": 1
+  },
+  "CV PR-AUC": 0.7366950295568743,
+  "PR-AUC std": 0.0122938326916354
+}

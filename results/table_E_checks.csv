@@ -1,0 +1,7 @@
+Check,Train rows,Test rows,Fraud,PR-AUC,ROC-AUC
+"Later period: train on days 1-151, test on later days",458895,81645,2828,0.679374,0.933759
+"Unseen clients, fold 0",432661,107879,3834,0.53821,0.868678
+"Unseen clients, fold 1",431959,108581,4001,0.560184,0.88725
+"Unseen clients, fold 2",433901,106639,3463,0.582985,0.882569
+"Unseen clients, fold 3",433058,107482,3697,0.58225,0.890001
+"Unseen clients, fold 4",430581,109959,3919,0.538778,0.875088

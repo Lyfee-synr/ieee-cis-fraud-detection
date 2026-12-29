@@ -1,0 +1,17 @@
+# Python 3.13, Google Colab. These four versions are printed by cell 0.1 of the notebook.
+pandas==2.2.3
+numpy==2.4.6
+scikit-learn==1.6.1
+matplotlib==3.10.0
+# Versions seen on Colab during the project
+lightgbm==4.6.0
+imbalanced-learn==0.14.2
+# Printed by cell E.0 (Appendix E). The version used in Appendix D was not recorded
+xgboost==3.4.1
+# Versions not recorded; the ones that Colab provides were used
+scipy
+kagglehub
+# Only for optional experiments in Appendices B and C
+catboost
+optuna
+shap
