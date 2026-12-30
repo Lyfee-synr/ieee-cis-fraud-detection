@@ -1,3 +1,4 @@
+# Code written with help from Claude (Anthropic). See report Section 1.3.
 # %% [markdown]
 # # **CMP6202: Detecting Fraudulent Card Transactions**
 #
@@ -37,6 +38,7 @@
 # I import everything here, once, following the Week 2 lab (cells 2-3). The versions are printed underneath so anyone can check which setup gave these results.
 
 # %%
+# Code written with help from Claude (Anthropic). See report Section 1.3.
 # 0.1 Libraries
 import glob
 import sys

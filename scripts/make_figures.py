@@ -1,3 +1,4 @@
+# Code written with help from Claude (Anthropic). See report Section 1.3.
 """Draws the report chart that compares the ten algorithms from the saved cross-validation table (no model is trained here).
 
 Usage: python scripts/make_figures.py results/table_D_2_algorithms.csv figures/algorithms_report.png
